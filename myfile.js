@@ -29,7 +29,7 @@ function showLiveResult() {
         let expressions = display.value
         let results = eval(expressions)
         if (results !== undefined && !isNaN(results)) {
-            LiveResults.textContent = new Intl.NumberFormat().format(results), expressions
+            LiveResults.textContent = new Intl.NumberFormat().format(results)
             // LiveResults.textContent = `${expressions} = ${results}`
         }
 
